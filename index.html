@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EduPeque | Educación inicial</title>
+  <link rel="icon" href="assets/img/lumo.png" type="image/png">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand-wordmark" href="#inicio">edupeque</a>
+    <nav><a href="#inicio">Inicio</a><a href="#inscripcion">Inscripción</a><a href="#talleres">Talleres</a></nav>
+    <button class="btn btn-primary" id="tema" type="button">Activar modo oscuro</button>
+  </header>
+  <main>
+    <div class="split-shell" id="inicio">
+      <section class="split-hero">
+      <p class="hero-pill">ESCUELA • FAMILIA • PEQUEÑOS GRANDES LOGROS</p>
+      <h1 class="hero-title">Cada pequeño paso cuenta.</h1>
+      <p class="hero-subtitle">Acompañamos sus emociones, celebramos sus logros y crecemos juntos.</p>
+      <img class="hero-illustration" src="assets/img/welcome-kids.png" alt="Niños regando una planta en EduPeque">
+    </section>
+    <section class="split-form-area" id="inscripcion">
+        <div class="auth-card">
+        <h2>Inscripción</h2>
+      <p class="text-secondary">Demostración local: los datos no se guardan. Todos los campos son obligatorios.</p>
+      <form id="registroForm" class="form-grid">
+        <div class="form-group">
+          <label class="form-label" for="nombre">Nombre del representante</label>
+          <input class="form-control" id="nombre" name="nombre" type="text" minlength="3" maxlength="60" autocomplete="name" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="correo">Correo electrónico</label>
+          <input class="form-control" id="correo" name="correo" type="email" autocomplete="email" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="telefono">Teléfono (10 dígitos, empieza con 09)</label>
+          <input class="form-control" id="telefono" name="telefono" type="tel" pattern="09[0-9]{8}" autocomplete="tel" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="nacimiento">Fecha de nacimiento del estudiante</label>
+          <input class="form-control" id="nacimiento" name="nacimiento" type="date" min="2020-01-01" max="2024-12-31" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="edad">Edad del estudiante (3 a 5 años)</label>
+          <input class="form-control" id="edad" name="edad" type="number" min="3" max="5" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="nivel">Nivel</label>
+          <select class="form-control" id="nivel" name="nivel" required>
+            <option value="">Seleccione un nivel</option>
+            <option>Inicial 1</option>
+            <option>Inicial 2</option>
+          </select>
+        </div>
+        <label class="casilla"><input type="checkbox" id="acepto" name="acepto" required> Acepto el uso de estos datos en la demostración</label>
+        <button class="btn btn-primary" type="submit">Enviar inscripción</button>
+        <p class="aviso" role="status"></p>
+      </form>
+        </div>
+      </section>
+    </div>
+    <section class="page-content" id="talleres">
+      <h2>Talleres para la comunidad</h2>
+      <p class="text-secondary">Las tarjetas usan datos de prueba de JSONPlaceholder, no son talleres reales.</p>
+      <button class="btn btn-primary" id="ver" type="button">Ver talleres</button>
+      <p id="estado" role="status"></p>
+      <div id="tarjetas" class="cards-grid"></div>
+    </section>
+  </main>
+  <footer class="pie"><p>Aprender. Sentir. Crecer. Proyecto de Aplicaciones Web, UTEQ.</p></footer>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
