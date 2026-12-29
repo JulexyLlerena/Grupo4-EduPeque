@@ -9,8 +9,19 @@ Grupo 4
 - Saltos Tello Joseph Orlando
 
 ## Estructura
-index.html, css/estilos.css, js/app.js y assets/img (imágenes PNG).
-Usa los mismos nombres de clases y variables que el EduPeque original.
+```
+Grupo4-EduPeque/
+├── assets/
+│   └── img/
+│       ├── lumo.png
+│       └── welcome-kids.png
+├── css/
+│   └── estilos.css
+├── js/
+│   └── app.js
+├── index.html
+└── README.md
+```
 
 ## Ejecución
 Abrir la carpeta en VS Code y pulsar «Go Live» (Live Server).
